@@ -37,6 +37,6 @@ flowchart TD
 
 Thirteen analytics and import tests and six API tests passed. Browser checks exercised both PostgreSQL and SQLite, including saving and reloading totals. A separate API test confirms a stale save is rejected. The external AI call was mocked.
 
-I used AI assistance to develop and document this prototype. All examples use synthetic records. The app has a single shared workspace and local role keys. A customer deployment needs individual accounts, tenant isolation and a privacy and security review. The project source is private.
+All examples use synthetic records. The app has a single shared workspace and local role keys. A customer deployment needs individual accounts, tenant isolation and a privacy and security review. The project source is private.
 
 © 2026 Sergio Hernandez. All rights reserved.

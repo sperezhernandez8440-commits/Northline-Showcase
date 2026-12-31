@@ -30,4 +30,4 @@ I'd ask a site manager and an HR partner to bring a fictional version of their m
 - I kept the replacement-cost assumption editable because a new assembler and a hard-to-fill technical role can have very different ramp times.
 - I separated the local demo from saved data. Opening a sample should never replace a team’s numbers.
 - I wanted to see the exact handbook paragraph behind a search result. A confident answer without the source would be difficult to defend in an HR meeting.
-- I used AI assistance for implementation, testing and drafting these notes. The project combines my interest in software engineering with my background in HR and manufacturing.
+- The project combines my interest in software engineering with my background in HR and manufacturing.
